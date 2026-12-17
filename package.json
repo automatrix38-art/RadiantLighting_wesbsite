@@ -1,0 +1,13 @@
+{
+  "name": "radiant-lighting-hostinger",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "node index.js --sitemap && npm test",
+    "test": "node --test seo.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "^5.1.0" }
+}
