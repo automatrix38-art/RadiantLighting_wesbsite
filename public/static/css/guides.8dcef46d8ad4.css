@@ -1,0 +1,32 @@
+/* Guides: plain black-and-white reading pages. Reuses .pg-head, .chips, .pgrid and .pcard from pages.css. */
+.pcard .meta{color:var(--muted)}
+.g-feat{display:grid;gap:20px;margin-bottom:44px}
+.g-feat .ph{aspect-ratio:16/10;background:var(--stone);overflow:hidden}
+.g-feat .ph img{width:100%;height:100%;object-fit:cover}
+.g-feat .meta{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.g-feat h2{font-size:clamp(26px,3.4vw,40px);font-weight:300;margin:8px 0 10px}
+.g-feat p{color:var(--muted);margin:0 0 14px;max-width:52ch;font-size:17px}
+.g-more{font-size:15px;border-bottom:1px solid var(--ink);padding-bottom:2px;display:inline-block}
+@media (min-width:900px){.g-feat{grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}}
+
+/* article: one narrow column */
+.g-art{max-width:720px;margin:0 auto;padding-top:28px}
+.g-art h1{font-size:clamp(30px,4.4vw,46px);font-weight:300;line-height:1.1;margin:0 0 14px}
+.g-meta{color:var(--muted);font-size:14px;margin:0 0 24px}
+.g-cover{margin:0 0 32px;background:var(--stone)}
+.g-cover img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.g-txt p{font-size:17px;line-height:1.7;color:var(--body);margin:0 0 16px}
+.g-txt h2{font-size:24px;font-weight:400;margin:34px 0 10px}
+.g-txt h3{font-size:19px;font-weight:400;margin:26px 0 8px}
+.g-txt ul,.g-txt ol{padding-left:22px;color:var(--body);font-size:17px;line-height:1.7;margin:0 0 16px}
+.g-txt a{text-decoration:underline;text-underline-offset:3px}
+.g-txt blockquote{margin:20px 0;padding:0 0 0 16px;border-left:2px solid var(--ink)}
+.g-txt blockquote p{margin:0}
+.g-txt hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+.g-prods{margin-top:40px;padding-top:20px;border-top:1px solid var(--line)}
+.g-prods h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:400;margin:0 0 6px}
+.g-prods a{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:17px}
+.g-prods a span{color:var(--muted);font-size:15px}
+.g-ask{margin:36px 0 0}
+.g-ask .btn{background:var(--ink);color:var(--white)}
+.g-strip{padding-top:56px}
